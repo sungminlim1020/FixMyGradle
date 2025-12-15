@@ -70,7 +70,36 @@ yaml
 4. Gradle 에러 로그 입력 후 **AI로 해결하기** 버튼 클릭
 
 ---
+### 1️⃣ 앱 실행 화면
 
+![홈 화면](screenshots/01_home.png)
+
+- FixMyGradle 메인 화면
+- Gradle 에러 로그 입력 대기 상태
+md
+코드 복사
+### 2️⃣ Gradle 에러 입력
+
+![에러 입력](screenshots/02_input_error.png)
+
+- Android Studio에서 발생한 Gradle 오류 로그를 입력
+- 실제 빌드 에러 그대로 복사하여 사용
+md
+코드 복사
+### 3️⃣ AI 분석 중
+
+![AI 분석](screenshots/03_analyzing.png)
+
+- OpenAI API를 이용한 오류 분석
+- 네트워크 요청 중 로딩 상태 표시
+md
+코드 복사
+### 4️⃣ 해결 방법 출력
+
+![결과](screenshots/04_result.png)
+
+- 오류 원인 요약
+- 단계별 해결 방법 제시
 ## 📌 주의 사항
 
 - API Key가 없으면 분석 기능이 동작하지 않습니다.
